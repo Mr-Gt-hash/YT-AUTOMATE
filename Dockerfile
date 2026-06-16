@@ -36,6 +36,9 @@ RUN mkdir -p uploads outputs && chmod 777 uploads outputs
 # Hugging Face Spaces requires the app to listen on port 7860
 ENV PORT=7860
 ENV HOST=0.0.0.0
+# Point moviepy/imageio at system FFmpeg instead of trying to download its own
+ENV IMAGEIO_FFMPEG_EXE=/usr/bin/ffmpeg
+ENV FFMPEG_BINARY=/usr/bin/ffmpeg
 
 # Expose port
 EXPOSE 7860
