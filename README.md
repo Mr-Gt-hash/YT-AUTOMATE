@@ -1,5 +1,5 @@
 ---
-title: Jigarzzz Video Suite
+title Video Suite
 emoji: 🚀
 colorFrom: indigo
 colorTo: purple
@@ -9,7 +9,7 @@ license: mit
 short_description: Free voice gen, video gen & anti-copyright yt
 ---
 
-# 🚀 Jigarzzz❤️ — Premium Video Suite
+# ❤️ — Premium Video Suite
 
 > **Unlimited Free Voice generation, video generation and Anti copyright yt**
 
