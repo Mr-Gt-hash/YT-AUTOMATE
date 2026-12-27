@@ -11,6 +11,10 @@ short_description: Free voice gen, video gen & anti-copyright yt
 
 # ❤️ — Premium Video Suite
 
+[![YT-AUTOMATE CI](https://github.com/Mr-Gt-hash/YT-AUTOMATE/actions/workflows/ci.yml/badge.svg)](https://github.com/Mr-Gt-hash/YT-AUTOMATE/actions/workflows/ci.yml)
+![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue)
+
 > **Unlimited Free Voice generation, video generation and Anti copyright yt**
 
 A powerful all-in-one video creation and safety editing tool built with Flask + FFmpeg + edge-tts.
